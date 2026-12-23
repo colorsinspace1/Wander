@@ -1,6 +1,6 @@
 #include "core.h"
 #include "samples.h"
-#include <opxy/q31.hpp>
+#include <opxy/math/Q31.hpp>
 
 // Wander: a generative instrument of ten key sounds by Colors In Space, after
 // Mutable Instruments' Marbles. Hold a key and it plays a line of its own in the

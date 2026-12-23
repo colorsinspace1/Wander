@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sdk": "1.6",
+  "sdk": "^2.0",
   "kind": "synth",
   "description": "Wander: hold a key and ten of Colors In Space's key sounds wander in a scale of their own.",
   "presetDefaults": {
