@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "id": "wander",
   "name": "Wander",
   "parameters": [
@@ -10,19 +10,51 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "key 1",
-          "key 2",
-          "key 3",
-          "key 4",
-          "key 5",
-          "key 6",
-          "key 7",
-          "key 8",
-          "key 9",
-          "key 10"
+          {
+            "id": "key1",
+            "label": "key 1"
+          },
+          {
+            "id": "key2",
+            "label": "key 2"
+          },
+          {
+            "id": "key3",
+            "label": "key 3"
+          },
+          {
+            "id": "key4",
+            "label": "key 4"
+          },
+          {
+            "id": "key5",
+            "label": "key 5"
+          },
+          {
+            "id": "key6",
+            "label": "key 6"
+          },
+          {
+            "id": "key7",
+            "label": "key 7"
+          },
+          {
+            "id": "key8",
+            "label": "key 8"
+          },
+          {
+            "id": "key9",
+            "label": "key 9"
+          },
+          {
+            "id": "key10",
+            "label": "key 10"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 0,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "rate",
@@ -33,7 +65,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 1,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "chance",
@@ -44,7 +78,9 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent"
+      "slot": 2,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "scale",
@@ -53,17 +89,43 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "minor",
-          "dorian",
-          "harm min",
-          "phrygian",
-          "lydian",
-          "major",
-          "maj pent",
-          "min pent"
+          {
+            "id": "minor",
+            "label": "minor"
+          },
+          {
+            "id": "dorian",
+            "label": "dorian"
+          },
+          {
+            "id": "harmMin",
+            "label": "harm min"
+          },
+          {
+            "id": "phrygian",
+            "label": "phrygian"
+          },
+          {
+            "id": "lydian",
+            "label": "lydian"
+          },
+          {
+            "id": "major",
+            "label": "major"
+          },
+          {
+            "id": "majPent",
+            "label": "maj pent"
+          },
+          {
+            "id": "minPent",
+            "label": "min pent"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 3,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "dejavu",
@@ -74,8 +136,10 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent",
-      "control": 0
+      "control": 0,
+      "slot": 4,
+      "unit": "none",
+      "caption": "stock00to99"
     },
     {
       "id": "length",
@@ -84,26 +148,76 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13",
-          "14",
-          "15",
-          "16"
+          {
+            "id": "choice0",
+            "label": "1"
+          },
+          {
+            "id": "choice1",
+            "label": "2"
+          },
+          {
+            "id": "choice2",
+            "label": "3"
+          },
+          {
+            "id": "choice3",
+            "label": "4"
+          },
+          {
+            "id": "choice4",
+            "label": "5"
+          },
+          {
+            "id": "choice5",
+            "label": "6"
+          },
+          {
+            "id": "choice6",
+            "label": "7"
+          },
+          {
+            "id": "choice7",
+            "label": "8"
+          },
+          {
+            "id": "choice8",
+            "label": "9"
+          },
+          {
+            "id": "choice9",
+            "label": "10"
+          },
+          {
+            "id": "choice10",
+            "label": "11"
+          },
+          {
+            "id": "choice11",
+            "label": "12"
+          },
+          {
+            "id": "choice12",
+            "label": "13"
+          },
+          {
+            "id": "choice13",
+            "label": "14"
+          },
+          {
+            "id": "choice14",
+            "label": "15"
+          },
+          {
+            "id": "choice15",
+            "label": "16"
+          }
         ]
       },
-      "display": "enum",
-      "control": 1
+      "control": 1,
+      "slot": 5,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "spread",
@@ -112,14 +226,28 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "1 oct",
-          "2 oct",
-          "3 oct",
-          "4 oct"
+          {
+            "id": "choice0",
+            "label": "1 oct"
+          },
+          {
+            "id": "choice1",
+            "label": "2 oct"
+          },
+          {
+            "id": "choice2",
+            "label": "3 oct"
+          },
+          {
+            "id": "choice3",
+            "label": "4 oct"
+          }
         ]
       },
-      "display": "enum",
-      "control": 2
+      "control": 2,
+      "slot": 6,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "jitter",
@@ -130,8 +258,10 @@
         "minimum": 0,
         "maximum": 1
       },
-      "display": "percent",
-      "control": 3
+      "control": 3,
+      "slot": 7,
+      "unit": "none",
+      "caption": "stock00to99"
     }
   ],
   "presets": {},
@@ -151,5 +281,92 @@
       "palette": 9
     }
   },
-  "press": "page"
+  "press": "page",
+  "savedOrder": {
+    "parameters": [
+      [
+        "sound",
+        false,
+        [
+          "key1",
+          "key2",
+          "key3",
+          "key4",
+          "key5",
+          "key6",
+          "key7",
+          "key8",
+          "key9",
+          "key10"
+        ]
+      ],
+      [
+        "rate",
+        false,
+        []
+      ],
+      [
+        "chance",
+        false,
+        []
+      ],
+      [
+        "scale",
+        false,
+        [
+          "minor",
+          "dorian",
+          "harmMin",
+          "phrygian",
+          "lydian",
+          "major",
+          "majPent",
+          "minPent"
+        ]
+      ],
+      [
+        "dejavu",
+        false,
+        []
+      ],
+      [
+        "length",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "choice2",
+          "choice3",
+          "choice4",
+          "choice5",
+          "choice6",
+          "choice7",
+          "choice8",
+          "choice9",
+          "choice10",
+          "choice11",
+          "choice12",
+          "choice13",
+          "choice14",
+          "choice15"
+        ]
+      ],
+      [
+        "spread",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "choice2",
+          "choice3"
+        ]
+      ],
+      [
+        "jitter",
+        false,
+        []
+      ]
+    ],
+    "shift": []
+  }
 }
